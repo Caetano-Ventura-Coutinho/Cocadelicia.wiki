@@ -8,6 +8,7 @@ A página home é a página inicial do usuário. Nessa página o usuário sabe u
 ### Navegação Interna Drawer
 ![Cabeçalho (2)](https://github.com/user-attachments/assets/7c04a56f-7048-4033-a752-3eb3040c3753)
 <br>
+O drawer mostrará o nome do usuário e sua foto a partir de um método construtor do objeto. Por enquanto não há formas de alterar o usuário.
 ![Cabeçalho (3)](https://github.com/user-attachments/assets/8851fcd7-2482-4267-bb68-c61322cadfda)
 ## Página das Receitas
 ![Cabeçalho (4)](https://github.com/user-attachments/assets/96d19edb-905e-4885-8561-3a014111a1f8)
@@ -16,7 +17,31 @@ A página home é a página inicial do usuário. Nessa página o usuário sabe u
 ![Páginas das receitasP](https://github.com/user-attachments/assets/81bce568-79c9-445b-8fa4-158538761548)
 <br>
 Cada página terá uma list view com os objetos das receitas daquela categoria. A listview.builder irá gerar container para cada objeto da lista, e nesse container mostrará a avaliação da receita, o nome dela e sua imagem que ao clicar levará para a página da receita da qual você clicou a partir de um construtor.
-## Página da Receita
+### Navegação Interna Receitas
+![Cabeçalho (8)](https://github.com/user-attachments/assets/77766cce-aaa3-4d5e-8361-9585e2936359)
+<br>
+![Cabeçalho (9)](https://github.com/user-attachments/assets/44b2a369-491a-4fd1-aad4-9708e9d3a4ae)
+<br>
+![Cabeçalho (11)](https://github.com/user-attachments/assets/3140584c-46b8-43c1-9fb0-5111adde17a5)
+<br>
+
+## Página da Receitas
+
+### Pratos
+![Página de ReceitaPB](https://github.com/user-attachments/assets/6f949bd5-883c-42e5-bfc0-6dc7b51e2873)
+![Página de ReceitaPV](https://github.com/user-attachments/assets/14619fe8-9db1-48ce-8bb2-d6525dda801c)
+![Página de ReceitaPC](https://github.com/user-attachments/assets/e86ce9f3-7d39-452a-9a85-e822c74de419)
+<br>
+### Sobremesas
+![Página de ReceitaSD](https://github.com/user-attachments/assets/f970d57a-0a30-49c2-838b-b35c3fe335bd)
+![Página de ReceitaSB](https://github.com/user-attachments/assets/679c3c57-a4d1-469d-ac97-ba4336e9260f)
+![Página de ReceitaSC](https://github.com/user-attachments/assets/0a6a9cb4-153f-44e3-b3b1-0b1e7d896338)
+<br>
+### Bebidas
+![Página de ReceitaBA](https://github.com/user-attachments/assets/4c339da0-0ec2-4096-8dd1-aeeaa3609093)
+![Página de ReceitaBC](https://github.com/user-attachments/assets/a01eceec-589a-49db-a4d2-5d72b013ee62)
+![Página de ReceitaBG](https://github.com/user-attachments/assets/d3f25bf8-15d1-40e2-acc3-11dfbafa40ec)
+<br>
 ## Página dos Restaurantes
 ![Restaurantes](https://github.com/user-attachments/assets/7325b78b-14d1-44ba-b5bb-e9bb91363c1e)
 <br>
