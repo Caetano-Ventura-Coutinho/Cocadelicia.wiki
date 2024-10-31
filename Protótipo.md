@@ -26,20 +26,32 @@ Cada página terá uma list view com os objetos das receitas daquela categoria. 
 <br>
 
 ## Página da Receitas
-
+![Cabeçalho (13)](https://github.com/user-attachments/assets/06319a08-e82a-4b94-ae7d-055a9ef879fe)
+<br>
+Ao clicar em uma das receitas, abrirá uma página que irá montar a receita com todas a informações como porção, instruções, ingredientes, nome, imagem, dica, avaliação e favorita. O widget Star Rating  ao clicar em seu valor, ele vai chamar o método avaliar que mudará o atributo Avaliacao da classe Receita. O textbutton.icon estará marcado ou desmarcado dependendo do valor favorito, se for false, o textbutton estará desmarcado, se for true o textbutton.icon estará marcado. Além disso, ao ser clicado, ele chamará o método Favoritar que inverterá o seu valor bool, deixando o restaurante favoritado ou desfavoritado. 
+A construção dos ingrediente é feito a partir de uma listview.builder da lista de ingredientes da receita. A listview criará um container para colocar a imagem do ingrediente, o nome e a quantidade, sendo essa última medida em diversos tipos (gramas, unidades, mililitros, xícara, colher e etc.)
+A construção das instruções da receita será uma listview.builder do atributo instrucoes do objeto receita. Cada container será montado onde cada container terá um item indexado dessas instruções. O número que vem antes das instruções será o index da instrução somada a 1, para dar a ordem na realização de instruções da receita.
+E por último tem a dica que vem do atributo receita.dica.
+<br>
 ### Pratos
 ![Página de ReceitaPB](https://github.com/user-attachments/assets/6f949bd5-883c-42e5-bfc0-6dc7b51e2873)
+<br>
 ![Página de ReceitaPV](https://github.com/user-attachments/assets/14619fe8-9db1-48ce-8bb2-d6525dda801c)
+<br>
 ![Página de ReceitaPC](https://github.com/user-attachments/assets/e86ce9f3-7d39-452a-9a85-e822c74de419)
 <br>
 ### Sobremesas
 ![Página de ReceitaSD](https://github.com/user-attachments/assets/f970d57a-0a30-49c2-838b-b35c3fe335bd)
+<br>
 ![Página de ReceitaSB](https://github.com/user-attachments/assets/679c3c57-a4d1-469d-ac97-ba4336e9260f)
+<br>
 ![Página de ReceitaSC](https://github.com/user-attachments/assets/0a6a9cb4-153f-44e3-b3b1-0b1e7d896338)
 <br>
 ### Bebidas
 ![Página de ReceitaBA](https://github.com/user-attachments/assets/4c339da0-0ec2-4096-8dd1-aeeaa3609093)
+<br>
 ![Página de ReceitaBC](https://github.com/user-attachments/assets/a01eceec-589a-49db-a4d2-5d72b013ee62)
+<br>
 ![Página de ReceitaBG](https://github.com/user-attachments/assets/d3f25bf8-15d1-40e2-acc3-11dfbafa40ec)
 <br>
 ## Página dos Restaurantes
@@ -49,7 +61,7 @@ A página dos restaurantes mostrará restaurantes nordestinos da cidade de São 
 ### Navegação Interna Restaurantes
 ![Cabeçalho (7)](https://github.com/user-attachments/assets/6893494d-6e40-4700-b21e-818ba78fc913)
 ## Página do Restaurante
-![Cabeçalho (5)](https://github.com/user-attachments/assets/78ea4e69-5c58-40e5-aea3-af4d1243006b)
+![Cabeçalho (12)](https://github.com/user-attachments/assets/ab6944ed-6062-4f31-8476-125bad287d46)
 <br>
 ![Páginas do restauranteN](https://github.com/user-attachments/assets/7beb246e-1734-47c7-99ec-d7258cf2d4ec)
 ![Páginas do restauranteJ](https://github.com/user-attachments/assets/e38e67f2-59f9-4735-9033-384e68febfa9)
