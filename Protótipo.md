@@ -14,6 +14,7 @@ O drawer mostrará o nome do usuário e sua foto a partir de um método construt
 ![Cabeçalho (4)](https://github.com/user-attachments/assets/96d19edb-905e-4885-8561-3a014111a1f8)
 <br>
 ![Páginas das receitasB](https://github.com/user-attachments/assets/8736e01f-4247-4c56-bbcd-6e2f726fa262)
+<br>
 ![Páginas das receitasP](https://github.com/user-attachments/assets/81bce568-79c9-445b-8fa4-158538761548)
 <br>
 Cada página terá uma list view com os objetos das receitas daquela categoria. A listview.builder irá gerar container para cada objeto da lista, e nesse container mostrará a avaliação da receita, o nome dela e sua imagem que ao clicar levará para a página da receita da qual você clicou a partir de um construtor.
